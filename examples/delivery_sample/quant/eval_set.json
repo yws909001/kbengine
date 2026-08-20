@@ -2,7 +2,7 @@
   "note": "评测集：query → 期望命中文档。用于月度 hit@3 评测，覆盖各策略线。",
   "cases": [
     {"query": "趋势跟踪策略怎么控制回撤", "expected_doc_id": "note_trend_rotation"},
-    {"query": "网格策略的撤单守卫是什么", "expected_doc_id": "note_meanrevert_grid"},
+    {"query": "网格策略的撤单保护是什么", "expected_doc_id": "note_meanrevert_grid"},
     {"query": "模型权重什么时候校准", "expected_doc_id": "note_model_calibration"},
     {"query": "新信号入库需要满足什么条件", "expected_doc_id": "note_model_calibration"},
     {"query": "网格策略和轮动策略有什么区别", "expected_doc_id": "note_meanrevert_grid"}
