@@ -2,10 +2,12 @@
 __pycache__/
 *.py[cod]
 *$py.class
+*.so
 
 # Distribution / packaging
 build/
 dist/
+*.egg
 *.egg-info/
 .eggs/
 
@@ -13,13 +15,34 @@ dist/
 .venv/
 venv/
 env/
+ENV/
 
-# Secrets / local config
+# Test / coverage / type-check caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# Secrets / local config（切勿提交）
 .env
 .env.*
 *.local
+secrets.json
+
+# Logs
+*.log
+logs/
+
+# Temp
+tmp/
+tmp/*
+.DS_Store
 
 # Editor / OS
 .idea/
 .vscode/
-.DS_Store
+*.swp
+*~
+Thumbs.db
