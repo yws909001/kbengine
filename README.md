@@ -98,7 +98,7 @@ def embed(text: str):
 本引擎是「知识库服务包」的技术内核。对外交付时配套：
 
 - 增量更新流程 → 质量检查 → 检索评测（`hit@3 ≥ 80%`）→ 月报
-- 范围 / 计价 / 维护 SOP 详见 [`知识库服务包.html`](https://github.com/<your-org>/kbengine/blob/main/docs)（见 `output/知识库服务包/`）
+- 范围 / 计价 / 维护 SOP 详见 [`知识库服务包.html`](docs/知识库服务包.html)
 
 ---
 
