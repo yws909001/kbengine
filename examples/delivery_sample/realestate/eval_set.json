@@ -1,0 +1,10 @@
+{
+  "note": "评测集：query → 期望命中文档。用于月度 hit@3 评测，覆盖各业务线。",
+  "cases": [
+    {"query": "客户犹豫要不要现在买房怎么应对", "expected_doc_id": "talk_buying_hesitation"},
+    {"query": "中介费都包含哪些服务", "expected_doc_id": "talk_agency_fee"},
+    {"query": "等额本息和等额本金有什么区别", "expected_doc_id": "talk_loan_rate"},
+    {"query": "客户对中介费敏感怎么处理", "expected_doc_id": "talk_agency_fee"},
+    {"query": "看空楼市该怎么跟客户沟通", "expected_doc_id": "talk_buying_hesitation"}
+  ]
+}
