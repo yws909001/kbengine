@@ -1,10 +1,10 @@
 {
   "note": "评测集：query → 期望命中文档。用于月度 hit@3 评测，覆盖各策略线。",
   "cases": [
-    {"query": "RPS 轮动怎么控制回撤", "expected_doc_id": "note_rps_rotation"},
-    {"query": "港股 ETF 网格的撤单守卫是什么", "expected_doc_id": "note_hk_etf_grid"},
-    {"query": "因子权重什么时候校准", "expected_doc_id": "note_factor_calibration"},
-    {"query": "新信号入库需要满足什么条件", "expected_doc_id": "note_factor_calibration"},
-    {"query": "网格策略和轮动策略有什么区别", "expected_doc_id": "note_hk_etf_grid"}
+    {"query": "趋势跟踪策略怎么控制回撤", "expected_doc_id": "note_trend_rotation"},
+    {"query": "网格策略的撤单守卫是什么", "expected_doc_id": "note_meanrevert_grid"},
+    {"query": "模型权重什么时候校准", "expected_doc_id": "note_model_calibration"},
+    {"query": "新信号入库需要满足什么条件", "expected_doc_id": "note_model_calibration"},
+    {"query": "网格策略和轮动策略有什么区别", "expected_doc_id": "note_meanrevert_grid"}
   ]
 }

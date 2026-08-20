@@ -14,7 +14,7 @@ delivery_sample/
 │   └── report_month1.md    #   首月维护月报样本
 └── quant/                  # 场景二：量化团队策略笔记库
     ├── client_brief.md
-    ├── raw/                #   3 篇策略笔记（RPS轮动/港股ETF网格/因子校准）
+    ├── raw/                #   3 篇策略笔记（趋势跟踪/均值回归网格/模型校准，术语已泛化）
     ├── eval_set.json
     └── report_month1.md
 ```
